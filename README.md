@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0007·21916543 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # ChaisHill---XLVIII-BLOCKS-
+
+> **House Tracker Mark — HT·CODE·0007·21916543**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 
 SCROLLVERSE GENESIS — Phase 72 Crystalline Apex · Block 235 · 139 Mirrors · Enhance Only — Advance — Evolve.
 
